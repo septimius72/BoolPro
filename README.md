@@ -7,7 +7,7 @@
 
 > **Deterministic, platform-specific Boolean string compiler tailored for Staff, Principal, and Executive Technical Talent Sourcing.**
 
-BoolPro is a standalone, client-side web application designed to solve common search failures in technical recruitment—such as Google's 32-word ceiling, syntax collation mismatches, and over-constrained X-Ray zero-result traps. It translates complex requisition parameters into syntax-accurate search queries across 6 major technical sourcing channels in real time.
+BoolPro is a standalone, client side web application designed to solve common search failures in technical recruitment such as Google's 32 word ceiling, syntax collation mismatches, and over constrained X-Ray zero result traps. It translates complex requisition parameters into syntax accurate search queries across 6 major technical sourcing channels in real time.
 
 ---
 
